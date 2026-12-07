@@ -11,10 +11,10 @@
 const CONFIG = {
 
   // Dayy of the month being celebrated (1–31)
-  day: 2,
+  day: 8,
 
   // The birthday person's name, shown on the memory wall and letter
-  name: "SEJAL",
+  name: "TAKLU BOSS",
 
   // The letter message. Use \n for line breaks.
   message:
