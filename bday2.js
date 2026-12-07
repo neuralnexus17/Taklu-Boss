@@ -35,8 +35,8 @@ Happy Birthday ♡`,
     { src:"p4.jpg", caption:"together" },
     { src:"p5.jpg", caption:"good days" },
     { src:"p6.jpg", caption:"always" },
-    { src:"p11.jpg", caption:"laughter" },
-    { src:"p12.jpg", caption:"forever" },
+    { src:"p7.jpg", caption:"laughter" },
+    { src:"p8.jpg", caption:"forever" },
     { src:"p9.jpg", caption:"us" }
   ],
 
